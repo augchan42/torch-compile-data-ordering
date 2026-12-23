@@ -30,10 +30,10 @@ No dependencies beyond numpy. Prints statistical tables and effect size comparis
 - `paper/main.tex` — Full paper source (single file, arxiv style)
 - `paper/references.bib` — BibTeX references
 - `paper/generate_plots.py` — Statistical summary script (data hardcoded, no external deps beyond numpy)
+- `paper/generate_figures.py` — Writes the paper's figures to `paper/figures/` (needs numpy and matplotlib)
 - `paper/arxiv.sty` — arXiv LaTeX style
 - `experiment/README.md` — Reproduction instructions pointing to sibling repos, key ADR index
 - `xits-math/` — Bundled XITS Math OTF fonts for XeLaTeX compilation
-- `docs/` — Supplementary materials (currently empty)
 
 ## Key Context
 

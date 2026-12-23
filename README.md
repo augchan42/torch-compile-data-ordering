@@ -20,7 +20,6 @@ This interaction between framework compilation and data ordering has not been pr
 ```
 paper/          LaTeX source, figures, references
 experiment/     Reproduction instructions + links to source data
-docs/           Supplementary materials
 xits-math/      Font files for LaTeX compilation
 ```
 
